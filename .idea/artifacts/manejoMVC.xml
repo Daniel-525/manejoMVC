@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="manejoMVC">
+    <output-path>$PROJECT_DIR$/out/artifacts/manejoMVC</output-path>
+    <root id="root">
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="manejoMVC" />
+        </element>
+      </element>
+      <element id="javaee-facet-resources" facet="manejoMVC/web/Web" />
+    </root>
+  </artifact>
+</component>
